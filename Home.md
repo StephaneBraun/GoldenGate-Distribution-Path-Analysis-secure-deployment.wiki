@@ -65,4 +65,9 @@ Two ways to launch the program:
 
 ![image](https://github.com/StephaneBraun/GoldenGate-Distribution-Path-Analysis-secure-deployment/assets/119328984/50754a3e-8acc-4046-8406-3dd2f304494d)
 
+Result : 
+
+![image](https://github.com/StephaneBraun/GoldenGate-Distribution-Path-Analysis-secure-deployment/assets/119328984/adaaf442-333a-4792-af72-e24bad92ee62)
+
+
 	
